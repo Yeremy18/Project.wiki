@@ -1,9 +1,10 @@
-### TEST### 
-## TEST## 
-# TEST# 
-
-*Goals*
+# Routerio - WIKI
+## Long Term Visions
+# Goals
 Routerio hopes to become one of the leading companies in the privacy sector using our products. Routers released by routerio will enhance personal privacy and increase internet safety for all users.
+# Where did we come from?
+
+# Vision and Mission 
 
 *Bio temp*
 
