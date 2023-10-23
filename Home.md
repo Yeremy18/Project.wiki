@@ -1,3 +1,7 @@
+### TEST### 
+## TEST## 
+# TEST# 
+
 *Goals*
 Routerio hopes to become one of the leading companies in the privacy sector using our products. Routers released by routerio will enhance personal privacy and increase internet safety for all users.
 
@@ -7,3 +11,4 @@ Rhenjiro is a student at CSU East Bay, where he majors in Computer Science. He p
 
 *Company Values*
 Routerio's main goals are to increase personal safety online, as well as data safety throughout the world. As a result, we envision ourselves to be 
+
