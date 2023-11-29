@@ -5,8 +5,13 @@ Routerio was created with privacy in mind. In the modern society, privacy is oft
 
 ### Vision and Mission 
 *Vision*
+To be a leader in the encryption business leading other advancements in online data privacy. 
+To be an advocate on online data privacy. 
+To be at the forefront of ethical data practices. 
 
 *Mission*
+Promote data privacy and the usage of secure networks. 
+Become an advocate of data privacy centered technology.
 
 
 ## Our Team
@@ -14,10 +19,11 @@ Rhenjiro is a student at CSU East Bay, where he majors in Computer Science. He p
 
 Yeremy joined the company because he believed that privacy should never be shared or plagiarized by anyone, he believes that privacy should never be shared with others and by creating (company’s name) he believes that the more people would feel secure knowing that there is someone protecting their privacy which is their personal identity.
 
-
+*Andrea's here*
 
 
 ## Company Values
+
 
 ## Opportunities for us
 Due to the nature of the information they process, government agencies such as the CIA, FBI and other federal agencies may benefit from using our product. 
@@ -25,6 +31,17 @@ Due to the nature of the information they process, government agencies such as t
 Data processing companies can also benefit from our product. Our product can ensure that the data the companies possess 
 
 ## Our Strategy
+Objective: To increase efficiency of data encryption 
+Key results: Achieve higher speed and efficiency of data encryption, removed potential that may be undiscovered. 
+
+Objective: To increase data privacy network and collaboration.
+Key results: Achieve collaboration with same oriented companies, Secure partnerships with companies that in the industry. 
+
+Objective: To strengthen customer trust in data protection
+Key result: Achieve a 90% customer satisfaction rate with the use of customer feedback, increase customer communication infrastucture.
+
+Objective: To Ensure compliance with local laws regarding data protection.
+Key result: Employ a standard in comparing local laws on data protection and where we stand, Employ a third party review company on our
 
 *Privacy is the best Policy*
 
