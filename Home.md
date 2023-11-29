@@ -25,6 +25,8 @@ Andrea is a first year student at California State University East Bay, majoring
 
 ## Company Values
 
+Routerio was founded with the idea of protecting people's privacy and our values represent what we are as a company. We want to gain people's trust by being as transparent as we can with them showing how much we care by protecting their information. With all that being said we would say that the value that more represents us is honesty because we care and protect our clients but also want to gain that respect because that shows how our work is done in the best way possible. 
+
 
 ## Opportunities for us
 The nature off our product would be very enticing to Federal agencies such as the FBI and the CIA. Government contracts will be one of main source of business for our company. We project that there may be a need of up to 1000 unit to cover all federal agency offices. 
