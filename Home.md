@@ -19,7 +19,8 @@ Rhenjiro is a student at CSU East Bay, where he majors in Computer Science. He p
 
 Yeremy joined the company because he believed that privacy should never be shared or plagiarized by anyone, he believes that privacy should never be shared with others and by creating (company’s name) he believes that the more people would feel secure knowing that there is someone protecting their privacy which is their personal identity.
 
-*Andrea's here*
+Andrea is a first year student at California State University East Bay, majoring in Computer Science. She joined the company because she believed that privacy should be a high priority and with Routerio she believes that privacy will always be taken seriously. Andrea is dedicated to being a part of a company that makes sure that privacy will always be kept and wont be taken away.
+
 
 
 ## Company Values
