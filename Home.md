@@ -26,9 +26,7 @@ Yeremy joined the company because he believed that privacy should never be share
 
 
 ## Opportunities for us
-Due to the nature of the information they process, government agencies such as the CIA, FBI and other federal agencies may benefit from using our product. 
-
-Data processing companies can also benefit from our product. Our product can ensure that the data the companies possess 
+The nature off our product would be very enticing to Federal agencies such as the FBI and the CIA. Government contracts will be one of main source of business for our company. We project that there may be a need of up to 1000 unit to cover all federal agency offices. 
 
 ## Our Strategy
 Objective: To increase efficiency of data encryption 
