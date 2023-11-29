@@ -29,7 +29,10 @@ Routerio was founded with the idea of protecting people's privacy and our values
 
 
 ## Opportunities for us
-The nature off our product would be very enticing to Federal agencies such as the FBI and the CIA. Government contracts will be one of main source of business for our company. We project that there may be a need of up to 1000 unit to cover all federal agency offices. 
+The nature off our product would be very enticing to Federal agencies such as the FBI and the CIA. Government contracts will be one of main source of business for our company. We project that there may be a need of up to 1000 unit to cover all federal agency offices.
+Opportunities that our company will hope to include with our product will be mainly connecting with government agencies, and getting funding from them. But we’re also open to other industries and companies to take part in the use of our product. Which could be other tech companies like Apple that also have privacy as a high priority, and other kinds of departments like game industries. Since leaks with game developing can be a big issue with their production, our products can help prevent leaks from occurring. Our products could be used for various different tech industries like media related, software related and personal uses, and our priority will be to provide the privacy that people want. 
+
+When it comes to showing off our product, we hope to present Routerio at (CES) which stands for Consumer Electronic Show. Which is an event that shows off many new tech products and we hope to show off and explain to others what our product can do. We want to be able and give more light to what we’ve been working on as a company and have more people learn about it on all levels. Other events we plan on showing off our products will be Legaltech, which focuses on law firms and legal departments. We also hope to promote Routerio on social media for the people that don’t go to tech type events to also have a chance to learn about the product online.  
 
 ## Our Strategy
 Objective: To increase efficiency of data encryption 
