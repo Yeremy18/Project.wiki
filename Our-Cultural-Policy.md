@@ -6,8 +6,7 @@ We strive to become a company with integrity in every step of our product's life
 
 Due to the nature of our product, we also have a social responsibility towards our customers and the general public. We believe that privacy is at utmost importance to all parties, however we are also strictly against the usage of our products in supporting illegal content. Therefore, one of our core virtues is to protect privacy and keep internet safety at the same time. 
 
-We also strive to be the best in our field, and therefore put excellence as one of our core virtues. We are always improving our products to reflect our commitment to continuously providing the best of the best. We also want to reflect this in all parts of our business, and hence we  
-have put an emphasis on customer care in every way possible. Our strive for excellence also puts adaptability as a core part of our business. With every technological advancement, we offer new products that continues to maintain privacy in the safest way possible. 
+We also strive to be the best in our field, and therefore put excellence as one of our core virtues. We are always improving our products to reflect our commitment to continuously providing the best of the best. We also want to reflect this in all parts of our business, and hence we have put an emphasis on customer care in every way possible. Our strive for excellence also puts adaptability as a core part of our business. With every technological advancement, we offer new products that continues to maintain privacy in the safest way possible. 
 
 ### What Motivates Us
 
