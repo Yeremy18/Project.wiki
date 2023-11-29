@@ -6,7 +6,7 @@ Routerio was created with privacy in mind. In the modern society, privacy is oft
 ### Vision and Mission 
 *Vision*
 T
-*Mission
+*Mission*
 
 
 ## Our Team
