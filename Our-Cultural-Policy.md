@@ -14,3 +14,7 @@ have put an emphasis on customer care in every way possible. Our strive for exce
 Data intrusion has become more and more common place in recent times, and at most it is not due to data interception. This has pushed us to create a new business surrounding this problem, and Routerio is that company. Motivated by data privacy and safety, we keep on pushing to create and provide the advanced tools to increase data privacy. 
 
 ### In Summary
+1. Integrity
+2. Social Responsibility
+3. Excellence
+4. Adaptability
