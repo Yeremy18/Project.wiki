@@ -1,10 +1,12 @@
 # Routerio - WIKI
 ## Long Term Visions
 ### Goals
-Routerio hopes to become one of the leading companies in the privacy sector using our products. Routers released by routerio will enhance personal privacy and increase internet safety for all users.
-### Where did we come from?
+Routerio was created with privacy in mind. In the modern society, privacy is often overlooked and has become a second to profit by companies. For this reason, we want to make the chance for personal users to bring privacy back into their own hands. With our router, users have the ability to encode the information that they receive and therefore increase personal privacy. 
 
 ### Vision and Mission 
+*Vision*
+T
+*Mission
 
 
 ## Our Team
@@ -18,7 +20,11 @@ Yeremy joined the company because he believed that privacy should never be share
 ## Company Values
 Routerio's main goals are to increase personal safety online, as well as data safety throughout the world. As a result, we envision ourselves to be 
 ## Opportunities for us
+Due to the nature of the information they process, government agencies such as the CIA, FBI and other federal agencies may benefit from using our product. 
+
+Data processing companies can also benefit from our product. Our product can ensure that the data the companies possess 
 
 ## Our Strategy
 
-*SLOGAN HERE*
+*Privacy is the best Policy*
+
