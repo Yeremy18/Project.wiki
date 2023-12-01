@@ -1,5 +1,9 @@
 ### At Our Core
-1. 
+1. Ensuring the safety of users on the internet.
+2. Denying access from services to harmful customers.
+3. Uphold fair usage of our product.
+4. Be accountable for our products and their usage.
+5. Have the benefit of the community first before others. 
 
 ### Board Members
 
