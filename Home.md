@@ -9,7 +9,8 @@ To be a leader in the encryption business leading other advancements in online d
 To be an advocate on online data privacy. 
 To be at the forefront of ethical data practices. 
 
-*Mission*
+*Mission* 
+
 Promote data privacy and the usage of secure networks. 
 Become an advocate of data privacy centered technology.
 
