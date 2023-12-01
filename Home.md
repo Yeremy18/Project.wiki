@@ -5,7 +5,7 @@ Routerio was created with privacy in mind. In the modern society, privacy is oft
 
 ### Vision and Mission 
 *Vision*
-To be a leader in the encryption business leading other advancements in online data privacy.
+To be a leader in the encryption business leading other advancements in online data privacy./n
 To be an advocate on online data privacy.
 To be at the forefront of ethical data practices.
 
