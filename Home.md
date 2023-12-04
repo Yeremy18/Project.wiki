@@ -23,7 +23,7 @@ Become an advocate of data privacy centered technology.
 
 
 ## Our Team
-Rhenjiro is a student at CSU East Bay, where he majors in Computer Science. He previously transferred from Shoreline Community College in Seattle, where he joined a couple of student-oriented STEM based clubs such as UinSTEM, aimed towards supporting non-cisgender STEM communities at his school. He joined Routerio because he believed that the privacy of data on the internet is an important virtue.
+Born in Indonesia, Rhenjiro is a student at CSU East Bay, where he majors in Computer Science. He previously transferred from Shoreline Community College in Seattle, where he joined a couple of student-oriented STEM based clubs such as UinSTEM, aimed towards supporting non-cisgender STEM communities at his school. He joined Routerio because he believed that the privacy of data on the internet is an important virtue, and his experiences with STEM projects lead him to join the board of directors of the Routerio.
 
 Yeremy joined the company because he believed that privacy should never be shared or plagiarized by anyone, he believes that privacy should never be shared with others and by creating (company’s name) he believes that the more people would feel secure knowing that there is someone protecting their privacy which is their personal identity.
 
